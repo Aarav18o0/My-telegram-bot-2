@@ -6,7 +6,7 @@ from telegram.ext import Application, CommandHandler, CallbackQueryHandler, Mess
 
 logging.basicConfig(format='%(asctime)s - %(name)s - %(levelname)s - %(message)s', level=logging.INFO)
 
-TOKEN = "8833501052:AAGsdb3RdB-b3NqYNr9JHH-zX5CoOeViOes"
+TOKEN = "8833501052:AAGAV5d8GZ7pKQgTCJNKaj297qSnF7-iHYg"
 BAD_WORDS = ["gali1", "gali2", "abuse", "saale", "kamine", "fraud", "badword"]
 
 SHAYARI_TRACKER = {}  
