@@ -1,17 +1,12 @@
-import os
 import logging
 import random
 from datetime import datetime
 from telegram import Update, InlineKeyboardButton, InlineKeyboardMarkup
 from telegram.ext import Application, CommandHandler, CallbackQueryHandler, MessageHandler, filters, ContextTypes
 
-logging.basicConfig(
-    format='%(asctime)s - %(name)s - %(levelname)s - %(message)s',
-    level=logging.INFO
-)
+logging.basicConfig(format='%(asctime)s - %(name)s - %(levelname)s - %(message)s', level=logging.INFO)
 
-TOKEN = os.getenv("TOKEN")
-
+TOKEN = "8833501052:AAGAV5d8GZ7pKQgTCJNKaj297qSnF7-iHYg"
 BAD_WORDS = ["gali1", "gali2", "abuse", "saale", "kamine", "fraud", "badword"]
 
 SHAYARI_TRACKER = {}  
